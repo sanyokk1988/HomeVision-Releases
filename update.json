@@ -1,1 +1,8 @@
-{"schema":1,"available":false,"packageName":"ru.homevision.tv","versionCode":0}
+{
+  "schema": 1,
+  "available": true,
+  "packageName": "ru.homevision.tv",
+  "versionCode": 29946380,
+  "sha256": "5e74d16aebb951f9a9df90567967a77e80d0e2c1631448a9aa5f026592f7b1af",
+  "url": "https://github.com/sanyokk1988/HomeVision-Releases/releases/download/v29946380/HomeVision.apk"
+}
